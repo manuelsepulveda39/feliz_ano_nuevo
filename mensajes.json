@@ -1,0 +1,834 @@
+{
+  "P001": {
+    "saludo": "Presidente del Consejo Scout Regional,",
+    "mensaje": "Cada año nuevo trae decisiones que todavía no conocemos y jóvenes que un día contarán lo que salió de ellas. Gracias por pensar en ellos cada vez que se sienta a la mesa del Consejo. Que 2027 le dé claridad en los días difíciles y mucha gente buena con quien celebrar los demás. ¡Feliz Año Nuevo desde Antioquia Scout!"
+  },
+  "P002": {
+    "saludo": "Vicepresidenta del Consejo Scout Regional,",
+    "mensaje": "Hay relevos que hacen posible llegar a la cima, y qué tranquilidad saber que usted está lista para tomar el morral cuando hace falta. Gracias por ese respaldo. Que 2027 le traiga caminos amables, buena conversación en cada parada y manos dispuestas a ayudarle con la carga. ¡Un muy feliz año!"
+  },
+  "P003": {
+    "saludo": "Secretaria del Consejo Scout Regional,",
+    "mensaje": "El libro de actas de 2027 está en blanco y ya nos da curiosidad saber qué historias va a guardar. Gracias por escribir la memoria del Consejo con tanto cuidado. Que en sus propias páginas haya viajes, risas y más de un renglón para contar lo feliz que fue. ¡Feliz Año Nuevo!"
+  },
+  "P004": {
+    "saludo": "Intendente del Consejo Scout Regional,",
+    "mensaje": "Antes de estrenar un año también se revisa el equipo. Quedan bien guardadas las risas, los aprendizajes y la gratitud por todo lo que usted mantuvo listo para los demás. Que 2027 le entregue cada cosa en su momento y le deje espacio en el morral para lo que venga. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P005": {
+    "saludo": "Tesorero Regional,",
+    "mensaje": "En el balance de 2026 hay un saldo que ninguna planilla alcanza a mostrar, la confianza que da saber que alguien cuida lo de todos. Gracias por eso. Para 2027 le deseamos salud en abundancia, alegrías con intereses y tiempo de sobra para gastarlo en lo que más quiere. ¡Feliz Año Nuevo!"
+  },
+  "P006": {
+    "saludo": "Representante Juvenil del Consejo Scout Regional,",
+    "mensaje": "En 2027 va a haber preguntas que los adultos todavía no nos hemos hecho, y qué bueno que haya quien las ponga sobre la mesa. Gracias por llevar la voz de tantos jóvenes. Que este año también te escuches a ti, te des permiso de cambiar de idea y te lances a algo que te emocione. ¡Feliz año!"
+  },
+  "P007": {
+    "saludo": "Canciller Regional,",
+    "mensaje": "Si entregáramos una condecoración por el año que termina, llevaría grabados los nombres de quienes se acuerdan de reconocer a los demás. El suyo iría de primero. Que 2027 le regale ceremonias bonitas y unas cuantas alegrías privadas, de las que se celebran sin protocolo. ¡Un abrazo grande y feliz año!"
+  },
+  "P008": {
+    "saludo": "Jefe Scout Regional,",
+    "mensaje": "Llevar el timón de una Región también es desvelarse por gente que a veces ni se entera. Gracias por hacerlo un año más. Que 2027 la encuentre descansada, rodeada de una tripulación que responde y con muchos motivos para sentirse orgullosa. ¡Feliz Año Nuevo desde Antioquia Scout!"
+  },
+  "P009": {
+    "saludo": "Subjefe Scout Regional,",
+    "mensaje": "Hay conversaciones que le cambian el rumbo a un año entero, y muchas ocurren lejos de los micrófonos. Gracias por estar en ellas con disposición y buen criterio. Que 2027 le traiga acuerdos sencillos, tintos sin afán y la satisfacción de ver crecer lo que ayudó a sembrar. ¡Un muy feliz año!"
+  },
+  "P010": {
+    "saludo": "Subjefe Scout Regional,",
+    "mensaje": "Toda expedición larga necesita a alguien que lea el mapa al lado de quien va guiando. Gracias por ocupar ese lugar y por ayudar a mantener el norte. Le deseamos un 2027 de cielos despejados y, para los días nublados, una buena tripulación y un termo lleno de café. ¡Feliz Año Nuevo!"
+  },
+  "P011": {
+    "saludo": "Equipo de la Comisión Regional de Programa de Jóvenes,",
+    "mensaje": "Se abre un año entero de sábados por inventar. En alguno de ellos, un juego que ustedes pensaron va a ser lo mejor de la semana de un niño que todavía no conocen. Gracias por eso. Que en 2027 la creatividad les rinda y también les toque estar del lado de los que juegan. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P012": {
+    "saludo": "Equipo de la Comisión Regional de Adultos en el Movimiento,",
+    "mensaje": "En 2027 alguien va a decir por primera vez «sí, quiero ser dirigente», con más ganas que certezas. Qué tranquilidad que los encuentre a ustedes. Gracias por acompañar a quienes acompañan. Les deseamos un año en el que también reciban cariño, buenos consejos y descansos a tiempo. ¡Feliz Año Nuevo!"
+  },
+  "P013": {
+    "saludo": "Equipo de la Comisión Regional de Desarrollo Institucional,",
+    "mensaje": "Quien siembra un árbol sabe que la sombra la van a disfrutar otros. Así vemos su trabajo, y por eso les agradecemos tanto. Ojalá 2027 les muestre los primeros brotes de lo que han cuidado con paciencia y les deje ratos para sentarse a mirar lo que ya creció. ¡Feliz año!"
+  },
+  "P014": {
+    "saludo": "Equipo de la Comisión Regional de Comunidad Protectora,",
+    "mensaje": "Nuestro primer deseo para 2027 es que cada niño, niña y joven de la Región se sienta escuchado y seguro. Gracias por trabajar para que ese deseo se cumpla todos los días. Que el nuevo año también los cuide a ustedes, con calma, descanso y personas en quienes apoyarse. ¡Un abrazo grande y feliz año!"
+  },
+  "P015": {
+    "saludo": "Equipo de la Comisión Regional para Cachorros,",
+    "mensaje": "Para un Cachorro, estrenar año es casi igual que estrenar zapatos. Hay que salir corriendo a ver si con ellos uno es más rápido. Ojalá ustedes empiecen 2027 con esas mismas ganas. Gracias por cuidar la edad en la que todo es posible antes del almuerzo. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P016": {
+    "saludo": "Equipo de la Comisión Regional para Lobatos,",
+    "mensaje": "Que la luna de enero los encuentre aullando de alegría y con la Manada completa. En 2027 llegarán lobatos con los ojos muy abiertos, buscando su lugar en la Roca del Consejo. Gracias por recibirlos con tanto cariño. Les deseamos buena caza, descanso y aventuras para contar. ¡Un muy feliz año!"
+  },
+  "P017": {
+    "saludo": "Equipo de la Comisión Regional para Webelos,",
+    "mensaje": "Hay una edad en la que uno ya no se siente tan pequeño y todavía no se siente tan grande. Gracias por caminar con los Webelos justo por ahí. Que 2027 les traiga a ustedes retos a la medida, ayudas oportunas y muchas ocasiones de decir «quién iba a creer que éramos capaces». ¡Feliz Año Nuevo!"
+  },
+  "P018": {
+    "saludo": "Equipo de la Comisión Regional para Scouts,",
+    "mensaje": "Seguro ya hay patrullas planeando el primer campamento del año y discutiendo quién lleva la olla. Gracias por darles la confianza para decidirlo juntos. Que 2027 les regale buenas rutas, nudos que aguanten y fogatas de las que nadie se quiera ir. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P019": {
+    "saludo": "Equipo de la Comisión Regional para Caminantes y Pioneros,",
+    "mensaje": "A los quince o a los diecisiete, un año alcanza para cambiar de música, de planes y de opinión sobre casi todo. Gracias por quedarse cerca mientras eso pasa. Que 2027 también los mueva a ustedes, les presente caminos nuevos y les dé buena compañía para recorrerlos. ¡Feliz año y un abrazo de todo el equipo!"
+  },
+  "P020": {
+    "saludo": "Equipo de la Comisión Regional para Rovers,",
+    "mensaje": "Remar la propia canoa suena más fácil en enero que en agosto. Gracias por acompañar a los Rovers cuando el río se pone movido y toca decidir. Que 2027 les traiga aguas tranquilas, causas que valgan la pena y amigos con quienes turnarse el remo. ¡Feliz Año Nuevo!"
+  },
+  "P021": {
+    "saludo": "Equipo del Núcleo de la Red de Jóvenes,",
+    "mensaje": "Si juntáramos los propósitos de Año Nuevo de todos los jóvenes de la Región, tendríamos material para cambiar unas cuantas cosas. Gracias por conectar a quienes se atreven a decirlos en voz alta. Que 2027 les multiplique los encuentros, las buenas ideas y los parches. ¡Un abrazo grande y feliz año!"
+  },
+  "P022": {
+    "saludo": "Equipo de la Comisión Regional de Relaciones Institucionales y Comunicaciones,",
+    "mensaje": "El año que empieza viene sin editar, sin filtros y con la memoria vacía. Gracias por ayudarnos a contar el que pasó y por encontrar historias donde otros solo veían una reunión. Que en 2027 vivan muchas cosas tan buenas que se les olvide sacar el celular. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P023": {
+    "saludo": "Equipo de la Comisión Regional de Crecimiento,",
+    "mensaje": "En algún barrio de Antioquia hay alguien que todavía no sabe que 2027 será el año de su primera pañoleta. Gracias por salir a encontrarlo. Les deseamos que el nuevo año también les abra puertas, les presente gente querida y les deje alegrías para repartir. ¡Un muy feliz año!"
+  },
+  "P024": {
+    "saludo": "Equipo de la Comisión Regional de Gestión del Riesgo,",
+    "mensaje": "Para 2027 les deseamos pronósticos favorables, botiquines que vuelvan sin abrir y muchos planes B que nunca hagan falta. Gracias por cuidar cada aventura de principio a fin. Que el nuevo año los trate con la misma atención que ustedes ponen en los demás. ¡Feliz Año Nuevo!"
+  },
+  "P025": {
+    "saludo": "Equipo de la Comisión Regional de Proyectos,",
+    "mensaje": "Tripulación, ajusten cinturones. 2027 ya está en la plataforma y el tanque va lleno de todo lo que aprendimos, nos reímos y sacamos adelante juntos. Gracias por este vuelo. Que el próximo nos lleve más lejos y nos encuentre igual de unidos. ¡Feliz año, familia, y nos vemos en el despegue!"
+  },
+  "P026": {
+    "saludo": "Equipo de la Comisión Regional de Calidad,",
+    "mensaje": "Un año nuevo es la oportunidad perfecta para la mejora continua, aunque también se vale dejar quieto lo que ya está bien. Gracias por ayudarnos a distinguir lo uno de lo otro. Que 2027 les traiga procesos sencillos, resultados bonitos y días a los que no haya que corregirles nada. ¡Feliz año y un abrazo de todo el equipo!"
+  },
+  "P027": {
+    "saludo": "Equipo PAS,",
+    "mensaje": "El tiempo que le regalaron a la Región en 2026 vale muchísimo, y por eso lo agradecemos tanto. Que 2027 se lo devuelva convertido en buenas noticias, salud para los suyos y mañanas que empiecen con música. Nos alegra comenzar otro año con ustedes cerca. ¡Feliz Año Nuevo!"
+  },
+  "P028": {
+    "saludo": "Equipo Regional de Logística y Servicios,",
+    "mensaje": "Falta una extensión, un parlante, una mesa más, y de alguna manera ustedes hacen que aparezca. Gracias por esa magia que tiene tanto de trabajo. Para 2027 les deseamos cargas livianas, transportes puntuales y que por una vez sean otros los que recojan las sillas. ¡Un abrazo grande y feliz año!"
+  },
+  "P029": {
+    "saludo": "Equipo Regional de Medios Tecnológicos,",
+    "mensaje": "Nuestro deseo para 2027 es que todo cargue a la primera, que nadie olvide la contraseña y que las actualizaciones lleguen a horas decentes. Gracias por su paciencia y por mantenernos en contacto. Que el nuevo año también los desconecte cuando haga falta descansar. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P030": {
+    "saludo": "Equipo de la Comisión Regional de Distritos,",
+    "mensaje": "El mapa de Antioquia en 2027 debería llevar dibujados los abrazos entre grupos que antes no se conocían. Varios tendrían su firma. Gracias por acortar distancias. Que el nuevo año les regale carreteras bonitas, anfitriones generosos y encuentros que justifiquen cada kilómetro. ¡Un muy feliz año!"
+  },
+  "P031": {
+    "saludo": "Equipo del Distrito Norte,",
+    "mensaje": "El norte sirve para orientarse, y al empezar un año eso se agradece el doble. Que su distrito encuentre en 2027 un rumbo compartido, con espacio para la voz de cada grupo. Gracias por mantener viva esa conversación. Les deseamos salud, buenas noticias y muchas visitas entre vecinos. ¡Feliz Año Nuevo!"
+  },
+  "P032": {
+    "saludo": "Equipo del Distrito Sur,",
+    "mensaje": "Ojalá el primer mensaje de 2027 en el chat del distrito sea una invitación y el segundo un «nosotros llevamos el chocolate». Gracias por hacer que los grupos del Sur se sientan cerca. Que este año les sobren planes compartidos y energía para disfrutarlos. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P033": {
+    "saludo": "Equipo del Distrito Oriente,",
+    "mensaje": "En Oriente hay mañanas que empiezan con neblina y terminan abriendo un paisaje enorme. Ojalá 2027 se parezca a eso, con paciencia para los ratos grises y buena vista después. Gracias por cuidar lo que une a sus grupos. ¡Feliz año y un abrazo de todo el equipo!"
+  },
+  "P034": {
+    "saludo": "Equipo del Distrito Occidente,",
+    "mensaje": "Por Occidente se despide el sol cada tarde. Con esa misma calma queremos despedir 2026 y darles las gracias por lo que construyeron juntos. Que el nuevo año les traiga buen clima, amistades que se afiancen y proyectos que dé gusto contar. ¡Feliz Año Nuevo!"
+  },
+  "P035": {
+    "saludo": "Equipo del Distrito Sol Naciente,",
+    "mensaje": "¿A quién más podríamos desearle un buen comienzo con tanta razón? El primer amanecer de 2027 parece hecho para un distrito llamado Sol Naciente. Gracias por la luz que comparten entre grupos. Que el año les llegue lleno de energía, de amigos y de ideas con ganas de salir. ¡Un abrazo grande y feliz año!"
+  },
+  "P036": {
+    "saludo": "Asistente Comercial,",
+    "mensaje": "Muchas personas conocen la Región a través de su saludo y de su paciencia para responder preguntas. Gracias por esa primera impresión. Que 2027 la sorprenda con buenas noticias, mensajes amables y tiempo para los planes que son solo suyos. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P037": {
+    "saludo": "Querida familia del Grupo Scout 1 Primero,",
+    "mensaje": "Nadie como ustedes para saber lo que vale ser el primero en dar un paso. Que el primer sábado de 2027 los encuentre con la pañoleta puesta y ganas de empezar otra historia. ¡Un apretón de mano izquierda y feliz año!"
+  },
+  "P038": {
+    "saludo": "Querida familia del Grupo Scout 2 UPB,",
+    "mensaje": "Se abren las matrículas para 2027. Hay cupo en amistad, salidas de campo y aventuras avanzadas, sin parciales y con práctica todos los sábados. Ojalá nadie se quede por fuera. ¡Feliz año y buen camino!"
+  },
+  "P039": {
+    "saludo": "Querida familia del Grupo Scout 3 Guacirí,",
+    "mensaje": "Ojalá 2027 tenga el tamaño de esas carpas en las que siempre se puede acomodar uno más. Gracias por un año de puertas abiertas y sonrisas compartidas. ¡Feliz año y mucha luz para todos!"
+  },
+  "P040": {
+    "saludo": "Querida familia del Grupo Scout 03 Quimbayas,",
+    "mensaje": "Los quimbayas hicieron con oro piezas que todavía nos asombran. Que en 2027 cada joven del grupo descubra el brillo de lo que puede crear con sus propias manos. ¡Feliz año de parte de toda la tripulación!"
+  },
+  "P041": {
+    "saludo": "Querida familia del Grupo Scout 4 IV San Ignacio,",
+    "mensaje": "San Ignacio invitaba a repasar el día con gratitud antes de dormir. Hoy hacemos ese ejercicio con el año completo y ustedes aparecen entre lo bueno. ¡Feliz 2027 y un abrazo hasta las estrellas!"
+  },
+  "P042": {
+    "saludo": "Querida familia del Grupo Scout 5 Kenya,",
+    "mensaje": "Baden-Powell escogió Kenia para vivir sus últimos años, cerca de las montañas que amaba. Que 2027 les regale a ustedes paisajes así, de los que uno mira en silencio y en buena compañía. ¡Un año muy feliz para todos en casa!"
+  },
+  "P043": {
+    "saludo": "Querida familia del Grupo Scout 6 Cóndores,",
+    "mensaje": "Un cóndor aprovecha el viento y llega lejísimos casi sin aletear. Les deseamos un 2027 con corrientes a favor y compañeros que avisen cuándo toca planear un rato. ¡Feliz año y buena caza para toda la familia!"
+  },
+  "P044": {
+    "saludo": "Querida familia del Grupo Scout 7 Ansalon de Krynn,",
+    "mensaje": "Toda gran saga merece un nuevo tomo. El de 2027 ya tiene héroes con pañoleta, mapas por dibujar y uno que otro dragón disfrazado de aguacero. ¡Un abrazo de nuestra tripulación y feliz año!"
+  },
+  "P045": {
+    "saludo": "Querida familia del Grupo Scout 7 Valhalla,",
+    "mensaje": "Un salón lleno de historias siempre tiene campo para otra mesa. Que en 2027 lleguen hazañas nuevas, ojalá con barro, risas y un final en el que todos vuelven a casa contentos. ¡Feliz año, lleno de momentos WOW!"
+  },
+  "P046": {
+    "saludo": "Querida familia del Grupo Scout 8 Amanzi,",
+    "mensaje": "«Amanzi» significa agua en zulú, y el agua siempre encuentra por dónde seguir. Que 2027 los lleve con esa misma alegría y les ponga muchos ríos limpios en el camino. ¡Feliz año bajo este cielo que compartimos!"
+  },
+  "P047": {
+    "saludo": "Querida familia del Grupo Scout 8 Catios,",
+    "mensaje": "Para 2027 les deseamos una fogata por cada logro, una canción por cada amigo nuevo y suficientes masmelos para las dos cosas. Ojalá tengan que salir por más. ¡Feliz año para cada pañoleta y cada hogar!"
+  },
+  "P048": {
+    "saludo": "Querida familia del Grupo Scout 9 Yggdrasill,",
+    "mensaje": "Cuentan las leyendas que Yggdrasil era un árbol tan grande que unía mundos enteros. Que en 2027 el suyo siga echando raíces en Bello y les dé sombra a muchos amigos más. ¡Un apretón de mano izquierda y feliz año!"
+  },
+  "P049": {
+    "saludo": "Querida familia del Grupo Scout 10 Mafeking,",
+    "mensaje": "En Mafeking, unos muchachos demostraron cuánto se crece cuando alguien confía en uno. Que en 2027 haya muchas responsabilidades grandes en manos de gente joven. ¡Feliz año y grandes aventuras!"
+  },
+  "P050": {
+    "saludo": "Querida familia del Grupo Scout 10 Katios,",
+    "mensaje": "El indicador que más nos importa para 2027 es cuántas veces se oye «¿cuándo es la próxima salida?». Con ustedes esperamos romper el récord. ¡Feliz año y mucha luz para sus hogares!"
+  },
+  "P051": {
+    "saludo": "Querida familia del Grupo Scout 18 Halcones,",
+    "mensaje": "Dicen que un halcón alcanza a ver detalles que a los demás se nos escapan. Ojalá en 2027 usen esa vista para encontrar a quien se está quedando solo y hacerle campo. ¡Feliz año de parte de toda la tripulación!"
+  },
+  "P052": {
+    "saludo": "Querida familia del Grupo Scout 21 Tahamies,",
+    "mensaje": "Brindemos por las recetas de campamento que salieron raras en 2026 y que alguien de todas formas quiso repetir. Que el nuevo año venga con mejor sazón y el mismo apetito. ¡Feliz 2027 y un abrazo hasta las estrellas!"
+  },
+  "P053": {
+    "saludo": "Querida familia del Grupo Scout 22 Nassau,",
+    "mensaje": "Con ese nombre provoca izar velas. Les deseamos un 2027 con brújula confiable, puertos amigos y alguien en cubierta que cante aunque desafine. ¡Un año muy feliz para todos en casa!"
+  },
+  "P054": {
+    "saludo": "Querida familia del Grupo Scout 23 Pijaos,",
+    "mensaje": "Que el primer grito de patrulla del año se oiga hasta la otra cuadra y que los vecinos pregunten qué hay que hacer para entrar. Así nos imaginamos su arranque de 2027. ¡Feliz año y buena caza para toda la familia!"
+  },
+  "P055": {
+    "saludo": "Querida familia del Grupo Scout 24 Mosqueteros,",
+    "mensaje": "Eran tres y terminaron siendo cuatro, porque siempre hay lugar para alguien valiente. Que 2027 les traiga nuevos compañeros de aventuras y causas que los mantengan unidos. ¡Un abrazo de nuestra tripulación y feliz año!"
+  },
+  "P056": {
+    "saludo": "Querida familia del Grupo Scout 25 Antílopes,",
+    "mensaje": "Enero invita a salir corriendo, y a los Antílopes eso les queda fácil. Les deseamos también un 2027 con pausas para esperar a los amigos y mirar lo que hay al lado del camino. ¡Feliz año, lleno de momentos WOW!"
+  },
+  "P057": {
+    "saludo": "Querida familia del Grupo Scout 27 Eluney,",
+    "mensaje": "Dentro de unos meses habrá en el grupo alguien muy querido que hoy todavía no conocen. Qué bonito pensar que 2027 ya viene en camino con esa sorpresa. ¡Feliz año bajo este cielo que compartimos!"
+  },
+  "P058": {
+    "saludo": "Querida familia del Grupo Scout 28 Nusedechi,",
+    "mensaje": "Que 2027 huela a tierra mojada, a chocolate en olla grande y a pañoleta recién lavada por alguien que prefirió no preguntar cómo se ensució tanto. ¡Feliz año para cada pañoleta y cada hogar!"
+  },
+  "P059": {
+    "saludo": "Querida familia del Grupo Scout 30 XXX de Tar,",
+    "mensaje": "En el morral de 2027 empacaríamos medias secas, buen humor y un amigo que sepa prender el fuego con leña húmeda. Con esas tres cosas se llega lejos. ¡Un apretón de mano izquierda y feliz año!"
+  },
+  "P060": {
+    "saludo": "Querida familia del Grupo Scout 31 Kayseepax,",
+    "mensaje": "Pasarán los meses y se olvidará quién ganó el juego, pero alguien seguirá contando cómo terminaron todos en el charco. Que 2027 les deje muchas historias así de buenas. ¡Feliz año y grandes aventuras!"
+  },
+  "P061": {
+    "saludo": "Querida familia del Grupo Scout 32 Tudor,",
+    "mensaje": "Un año nuevo se parece a un castillo por explorar, con puertas que dan curiosidad y pasadizos que es mejor recorrer en patrulla. Que disfruten cada rincón de 2027. ¡Feliz año y mucha luz para sus hogares!"
+  },
+  "P062": {
+    "saludo": "Querida familia del Grupo Scout 33 Helade,",
+    "mensaje": "En la antigua Hélade nacieron unos juegos que reunían a pueblos enteros. Que en 2027 los de ustedes logren lo mismo, sobre todo entre quienes apenas se conocen. ¡Feliz año de parte de toda la tripulación!"
+  },
+  "P063": {
+    "saludo": "Querida familia del Grupo Scout 44 El Dorado,",
+    "mensaje": "Muchos buscaron El Dorado con mapas equivocados. Ustedes la tienen más fácil, porque el tesoro queda donde se reúnen cada semana. Que en 2027 se les multiplique. ¡Feliz año y un abrazo hasta las estrellas!"
+  },
+  "P064": {
+    "saludo": "Querida familia del Grupo Scout 49 Francisco Zapata,",
+    "mensaje": "Un grupo que lleva el nombre de una persona nos recuerda que una sola vida puede tocar muchas otras. Que en 2027 cada quien descubra qué huella quiere dejar. ¡Un año muy feliz para todos en casa!"
+  },
+  "P065": {
+    "saludo": "Querida familia del Grupo Scout 50 Quimbaya,",
+    "mensaje": "A las familias que firman permisos, prestan ollas y esperan despiertas el regreso, gracias por otro año de confianza. Que 2027 les devuelva hijos con más historias que ropa limpia. ¡Feliz año y buena caza para toda la familia!"
+  },
+  "P066": {
+    "saludo": "Querida familia del Grupo Scout 52 Anaconas,",
+    "mensaje": "Los caminos más bonitos de la montaña los abrieron muchos pies, uno detrás de otro. Que en 2027 el grupo siga dejando sendero para quienes vienen atrás. ¡Un abrazo de nuestra tripulación y feliz año!"
+  },
+  "P067": {
+    "saludo": "Querida familia del Grupo Scout 53 San Francisco,",
+    "mensaje": "Gracias por los gestos que nadie aplaudió en 2026, como lavar la olla que no era de uno o devolverse por el que faltaba. Con gente así, el año nuevo pinta muy bien. ¡Feliz 2027, lleno de momentos WOW!"
+  },
+  "P068": {
+    "saludo": "Querida familia del Grupo Scout 55 Nabusimake,",
+    "mensaje": "Nabusímake suele traducirse como «la tierra donde nace el sol». Qué buen nombre para estrenar un año entero de mañanas con aire puro y caminos por andar. ¡Feliz 2027 bajo este cielo que compartimos!"
+  },
+  "P069": {
+    "saludo": "Querida familia del Grupo Scout 57 Quetzalcoatl,",
+    "mensaje": "Quetzalcóatl, la serpiente emplumada, unía la tierra con el cielo. Eso mismo les deseamos en 2027, los pies bien puestos en el camino y la imaginación volando altísimo. ¡Feliz año para cada pañoleta y cada hogar!"
+  },
+  "P070": {
+    "saludo": "Querida familia del Grupo Scout 59 Los Delfines,",
+    "mensaje": "Los delfines viajan en grupo, juegan por el camino y ayudan al que lo necesita. Nos parece un excelente plan para 2027. ¡Un apretón de mano izquierda y feliz año!"
+  },
+  "P071": {
+    "saludo": "Querida familia del Grupo Scout 60 Cóndores,",
+    "mensaje": "Que 2027 los lleve a una cumbre desde la que se vea todo lo que caminaron y que en el fondo del morral aparezca, de milagro, un bocadillo con queso para celebrar. ¡Feliz año y grandes aventuras!"
+  },
+  "P072": {
+    "saludo": "Querida familia del Grupo Scout 61 Arkhia,",
+    "mensaje": "Por las rifas, las empanadas y todas esas ventas que terminan convertidas en campamento, un aplauso de pie. Que en 2027 el esfuerzo les rinda y las alegrías alcancen para todos. ¡Feliz año y mucha luz para sus hogares!"
+  },
+  "P073": {
+    "saludo": "Querida familia del Grupo Scout 64 Estrella de David,",
+    "mensaje": "Mucho antes del GPS, la gente viajaba de noche confiando en una estrella. Que en 2027 nunca les falte una que los oriente ni amigos con quienes seguirla. ¡Feliz año de parte de toda la tripulación!"
+  },
+  "P074": {
+    "saludo": "Querida familia del Grupo Scout 66 Quiramas,",
+    "mensaje": "Quien en enero pregunta cómo se hace un ballestrinque, en diciembre lo estará explicando con cara de experto. Así de rápido se crece en un grupo scout. ¡Feliz 2027 y un abrazo hasta las estrellas!"
+  },
+  "P075": {
+    "saludo": "Querida familia del Grupo Scout 68 San Francisco de Asís,",
+    "mensaje": "San Francisco le decía hermano al sol y hermana al agua. Que en 2027 cada salida les recuerde lo grande que es esa familia y lo bonito que es cuidarla. ¡Un año muy feliz para todos en casa!"
+  },
+  "P076": {
+    "saludo": "Querida familia del Grupo Scout 69 Wayra,",
+    "mensaje": "«Wayra» es viento en quechua, y el viento sabe llevar lejos las canciones. Que en 2027 las del grupo lleguen hasta donde haga falta un poco de alegría. ¡Feliz año y buena caza para toda la familia!"
+  },
+  "P077": {
+    "saludo": "Querida familia del Grupo Scout 71 Rakut,",
+    "mensaje": "En 2027 van a estrenar juegos, y seguro alguien propondrá cambiar las reglas en la mitad. Háganle caso de vez en cuando, que así nacen los mejores. ¡Un abrazo de nuestra tripulación y feliz año!"
+  },
+  "P078": {
+    "saludo": "Querida familia del Grupo Scout 76 San Agustín,",
+    "mensaje": "San Agustín pasó buena parte de su vida buscando respuestas y nunca perdió la inquietud. Que 2027 les traiga preguntas que valgan la pena y amigos con quienes conversarlas. ¡Feliz año, lleno de momentos WOW!"
+  },
+  "P079": {
+    "saludo": "Querida familia del Grupo Scout 79 Ashanti,",
+    "mensaje": "Que en 2027 la lluvia llegue cuando las carpas ya estén armadas y el sol cuando las medias sigan mojadas. Del resto se encargan ustedes con su alegría. ¡Feliz año bajo este cielo que compartimos!"
+  },
+  "P080": {
+    "saludo": "Querida familia del Grupo Scout 82 Nuevo Sendero,",
+    "mensaje": "Enero parece inventado para un grupo que se llama Nuevo Sendero. Que en 2027 caminen con curiosidad y vayan dejando señales de pista para quienes quieran alcanzarlos. ¡Feliz año para cada pañoleta y cada hogar!"
+  },
+  "P081": {
+    "saludo": "Querida familia del Grupo Scout 87 Kawiyari,",
+    "mensaje": "Nos gusta la idea de empezar el año saludando con la izquierda, la mano que queda más cerca del corazón. Así, uno por uno, les va este saludo a todos. ¡Un apretón y muy feliz 2027!"
+  },
+  "P082": {
+    "saludo": "Querida familia del Grupo Scout 94 Mafeking,",
+    "mensaje": "En Mafeking, los mensajes viajaban en bicicleta y en manos de muchachos valientes. Ojalá 2027 les traiga misiones así de emocionantes y muchas buenas noticias para repartir. ¡Feliz año y grandes aventuras!"
+  },
+  "P083": {
+    "saludo": "Querida familia del Grupo Scout 95 Ubuntu Calatrava,",
+    "mensaje": "«Yo soy porque nosotros somos» es una forma de explicar la palabra ubuntu. Que 2027 les dé muchas ocasiones de decir «nosotros» con la boca llena. ¡Feliz año y mucha luz para sus hogares!"
+  },
+  "P084": {
+    "saludo": "Querida familia del Grupo Scout 100 Defensores Medellín,",
+    "mensaje": "Una ciudad también se defiende sembrando un árbol, saludando al vecino y cuidando el parque. Que en 2027 Medellín los siga viendo en la calle haciendo el bien. ¡Feliz año de parte de toda la tripulación!"
+  },
+  "P085": {
+    "saludo": "Querida familia del Grupo Scout 103 Wathabu,",
+    "mensaje": "Guarden la primera idea loca que salga en la reunión de enero. En diciembre de 2027 la vuelven a leer y se ríen juntos de lo lejos que llegó. ¡Feliz año y un abrazo hasta las estrellas!"
+  },
+  "P086": {
+    "saludo": "Querida familia del Grupo Scout 104 San Bernardo,",
+    "mensaje": "El paso de San Bernardo, en los Alpes, se hizo famoso por su refugio para viajeros. Que en 2027 el grupo también sea ese lugar al que uno llega cansado y del que sale sonriendo. ¡Un año muy feliz para todos en casa!"
+  },
+  "P087": {
+    "saludo": "Querida familia del Grupo Scout 105 Arda UPB,",
+    "mensaje": "El nombre del grupo nos suena a fogata. Que 2027 les traiga una chispa de curiosidad, buena leña y mucha gente alrededor con ganas de cantar. ¡Feliz año y buena caza para toda la familia!"
+  },
+  "P088": {
+    "saludo": "Querida familia del Grupo Scout 107 Galileo,",
+    "mensaje": "A Galileo le bastó un telescopio pequeño para descubrirle lunas a Júpiter. Que en 2027 ustedes también encuentren maravillas con lo que tengan a la mano. ¡Un abrazo de nuestra tripulación y feliz año!"
+  },
+  "P089": {
+    "saludo": "Querida familia del Grupo Scout 108 Sattwa,",
+    "mensaje": "En sánscrito, «sattva» habla de armonía y claridad. Se las deseamos enteritas para 2027, con uno que otro alboroto de patrulla para que haya de todo. ¡Feliz año, lleno de momentos WOW!"
+  },
+  "P090": {
+    "saludo": "Querida familia del Grupo Scout 109 Chakana,",
+    "mensaje": "La chakana suele verse como una escalera entre la tierra y el cielo. Que en 2027 cada escalón les muestre algo nuevo y siempre haya una mano para subir al siguiente. ¡Feliz año bajo este cielo que compartimos!"
+  },
+  "P091": {
+    "saludo": "Querida familia del Grupo Scout 111 Intisana,",
+    "mensaje": "Que en 2027 el círculo tenga que hacerse más grande porque ya no cabe tanta gente querida. Es de los problemas más lindos que puede tener un grupo. ¡Feliz año para cada pañoleta y cada hogar!"
+  },
+  "P092": {
+    "saludo": "Querida familia del Grupo Scout 112 Kimyaripanda,",
+    "mensaje": "El cohete de Proyectos pasa por su sede a dejarles un encargo para 2027. Adentro vienen sábados soleados, papás puntuales y dirigentes con la energía recargada. ¡Un apretón de mano izquierda y feliz año!"
+  },
+  "P093": {
+    "saludo": "Querida familia del Grupo Scout 114 Celta,",
+    "mensaje": "Los celtas celebraban el cambio de ciclo alrededor del fuego. Que las fogatas de 2027 les sirvan para soltar lo pesado, contar lo bueno y cantar hasta tarde. ¡Feliz año y grandes aventuras!"
+  },
+  "P094": {
+    "saludo": "Querida familia del Grupo Scout 126 Khymera Calasanz,",
+    "mensaje": "San José de Calasanz abrió una escuela para niños que no tenían dónde aprender. Que en 2027 cada reunión conserve algo de esa puerta abierta. ¡Feliz año y mucha luz para sus hogares!"
+  },
+  "P095": {
+    "saludo": "Querida familia del Grupo Scout 127 Vikingos,",
+    "mensaje": "Se arma otra expedición y ya se oyen los remos. Que 2027 les descubra costas nuevas, les llene el barco de amigos y les alcance el pan para todos. ¡Feliz año de parte de toda la tripulación!"
+  },
+  "P096": {
+    "saludo": "Querida familia del Grupo Scout 128 Abira,",
+    "mensaje": "Que en 2027 cada quien encuentre a esa persona a la que se le puede contar todo de una bolsa de dormir a la otra. Un amigo así alegra el año completo. ¡Feliz año y un abrazo hasta las estrellas!"
+  },
+  "P097": {
+    "saludo": "Querida familia del Grupo Scout 130 Tahamies,",
+    "mensaje": "Nuestro pronóstico para 2027 en su grupo anuncia canciones pegajosas, voces roncas los domingos y niños que repiten el mismo coro hasta el jueves. ¡Qué buen año se viene! ¡Que sea muy feliz para todos en casa!"
+  },
+  "P098": {
+    "saludo": "Querida familia del Grupo Scout 131 Jorge Cock Quevedo,",
+    "mensaje": "La primera izada de bandera de 2027 la hará alguien con las manos temblando de emoción. Gracias por estar al lado para decirle que lo está haciendo bien. ¡Feliz año y buena caza para toda la familia!"
+  },
+  "P099": {
+    "saludo": "Querida familia del Grupo Scout 137 Alcalá,",
+    "mensaje": "Que en 2027 el carro, la buseta y hasta la fila del supermercado se vuelvan escenario de canciones scout. Las familias ya saben que resistirse es inútil. ¡Un abrazo de nuestra tripulación y feliz año!"
+  },
+  "P100": {
+    "saludo": "Querida familia del Grupo Scout 138 Arawak,",
+    "mensaje": "Si dibujaran el mapa de los lugares donde fueron felices en 2026, ¿cuántas equis le pondrían? Que el del nuevo año necesite una hoja más grande. ¡Feliz 2027, lleno de momentos WOW!"
+  },
+  "P101": {
+    "saludo": "Querida familia del Grupo Scout 142 Forjadores,",
+    "mensaje": "El hierro se trabaja con calor, paciencia y buen pulso. Que 2027 les dé la temperatura justa para forjar carácter, amistades y uno que otro sueño grande. ¡Feliz año bajo este cielo que compartimos!"
+  },
+  "P102": {
+    "saludo": "Querida familia del Grupo Scout 145 Kinich Ahau,",
+    "mensaje": "Kinich Ahau era el señor del sol para los mayas. Con ese padrino les auguramos un 2027 de días claros, sombreros bien puestos y bloqueador compartido. ¡Feliz año para cada pañoleta y cada hogar!"
+  },
+  "P103": {
+    "saludo": "Querida familia del Grupo Scout 153 Balandú,",
+    "mensaje": "Balandú es también un pueblo imaginado por la literatura antioqueña. Que en 2027 ustedes sigan escribiendo el suyo, con montañas, amigos y capítulos que dé gusto releer. ¡Un apretón de mano izquierda y feliz año!"
+  },
+  "P104": {
+    "saludo": "Querida familia del Grupo Scout 157 Buena Aventura,",
+    "mensaje": "Solemos desear que el año traiga una buena aventura. Como ustedes ya la llevan en el nombre, esta vez pedimos cincuenta y dos, una por semana. ¡Feliz 2027 y a empacar!"
+  },
+  "P105": {
+    "saludo": "Querida familia del Grupo Scout 164 La Campina,",
+    "mensaje": "Que 2027 les dé pasto para jugar descalzos, sombra para descansar y muchos atardeceres de esos en los que el campo entero se pone dorado. ¡Feliz año y mucha luz para sus hogares!"
+  },
+  "P106": {
+    "saludo": "Querida familia del Grupo Scout 165 Brownsea Concepción,",
+    "mensaje": "En 2027 se cumplen 120 años del campamento de Brownsea, y a ustedes les toca celebrarlo con ese nombre en el corazón. Que sea un año digno de la isla donde empezó todo. ¡Feliz año de parte de toda la tripulación!"
+  },
+  "P107": {
+    "saludo": "Querida familia del Grupo Scout 168 Emmanuel,",
+    "mensaje": "Emmanuel significa «Dios con nosotros», una compañía que da confianza al empezar. Que en 2027 cada persona del grupo sienta que tiene con quién caminar. ¡Feliz año y un abrazo hasta las estrellas!"
+  },
+  "P108": {
+    "saludo": "Querida familia del Grupo Scout 171 Salvadores,",
+    "mensaje": "A veces basta un «¿y vos cómo estás?» para rescatarle el día a alguien. Que en 2027 no pierdan esa buena costumbre y que también la tengan con ustedes. ¡Un año muy feliz para todos en casa!"
+  },
+  "P109": {
+    "saludo": "Querida familia del Grupo Scout 174 Camelot,",
+    "mensaje": "En la mesa redonda nadie quedaba en la punta. Que las decisiones de 2027 se tomen así, con todas las sillas a la misma distancia y algo rico en el centro. ¡Feliz año y buena caza para toda la familia!"
+  },
+  "P110": {
+    "saludo": "Querida familia del Grupo Scout 198 Titanes,",
+    "mensaje": "Cuentan que al titán Atlas le tocó cargar el cielo él solo. Ustedes tienen la ventaja de repartirse el peso. Que 2027 les traiga hazañas enormes y hombros de sobra. ¡Un abrazo de nuestra tripulación y feliz año!"
+  },
+  "P111": {
+    "saludo": "Querida familia del Grupo Scout 210 Orión,",
+    "mensaje": "Enero es un buen mes para buscar a Orión. En la primera noche despejada, salgan a saludarlo y pidan juntos un deseo para 2027. Seguro los reconoce por el nombre. ¡Feliz año, lleno de momentos WOW!"
+  },
+  "P112": {
+    "saludo": "Querida familia del Grupo Scout 211 Benedictinos,",
+    "mensaje": "La tradición benedictina recibe a cada huésped como a alguien muy importante. Que en 2027 todo el que toque la puerta del grupo se sienta así desde el primer día. ¡Feliz año bajo este cielo que compartimos!"
+  },
+  "P113": {
+    "saludo": "Querida familia del Grupo Scout 213 UCO,",
+    "mensaje": "Entre la pañoleta que todavía huele a nueva y la que ya perdió el color caben muchos años de amistad. Que 2027 les sume otro de los buenos. ¡Feliz año para cada pañoleta y cada hogar!"
+  },
+  "P114": {
+    "saludo": "Querida familia del Grupo Scout 222 Santa María de la Candelaria,",
+    "mensaje": "Candelaria nos hace pensar en candela, y un año recién estrenado siempre agradece un poco de luz. Que la de ustedes alcance para calentar muchos corazones en 2027. ¡Un apretón de mano izquierda y feliz año!"
+  },
+  "P115": {
+    "saludo": "Querida familia del Grupo Scout 421 Horizontes,",
+    "mensaje": "Lo bueno del horizonte es que se corre cada vez que uno avanza. Que 2027 los mantenga caminando, con ganas de ver qué hay después de la próxima loma. ¡Feliz año y grandes aventuras!"
+  },
+  "P116": {
+    "saludo": "Querida familia del Grupo Scout 934 Fawkes,",
+    "mensaje": "Un grupo con nombre de fénix sabe muy bien lo que es estrenar plumas. Que 2027 les encienda el ánimo y los vea volar más alto que nunca. ¡Feliz año y mucha luz para sus hogares!"
+  },
+  "P117": {
+    "saludo": "Equipo de Forjadores de Lazos,",
+    "mensaje": "Dos jóvenes imaginaron cómo acercar a los grupos de Bello, y nosotros tenemos muchas ganas de ver hasta dónde llega esa idea. Gracias por dejarnos acompañarlos. Que 2027 les traiga aliados, encuentros inolvidables y el orgullo de ver los lazos bien firmes. ¡Feliz año y un abrazo de todo el equipo!"
+  },
+  "P118": {
+    "saludo": "¡Hola, Andrés Felipe!",
+    "mensaje": "Para 2027 te deseamos una idea que llegue de sorpresa, un cuaderno cerca para alcanzarla y un amigo que te diga «dale, yo te ayudo». Con eso arranca cualquier proyecto. ¡Feliz año!"
+  },
+  "P119": {
+    "saludo": "¡Hola, Anyela!",
+    "mensaje": "Que tu 2027 tenga más domingos largos que lunes apurados y que en la agenda nueva aparezca pronto un plan escrito solo para ti. ¡Un abrazo grande y feliz año!"
+  },
+  "P120": {
+    "saludo": "¡Hola, Boris!",
+    "mensaje": "Ojalá este año pases frente a algo que ayudaste a construir y veas a alguien disfrutándolo sin saber que fue cosa tuya. Esa satisfacción te la deseamos para todo 2027. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P121": {
+    "saludo": "¡Hola, Juan Carlos!",
+    "mensaje": "Que en 2027 los compromisos te dejen espacio para las personas, los libros o las caminatas que vienes aplazando. Nos alegró compartir el curso contigo y esperamos volver a cruzarnos. ¡Un muy feliz año!"
+  },
+  "P122": {
+    "saludo": "¡Hola, Catalina!",
+    "mensaje": "Hay años que llegan con instrucciones y otros que toca ir armando con lo que haya en la caja. Que el tuyo traiga todas las piezas y alguna de repuesto. ¡Feliz 2027, lleno de buenas sorpresas!"
+  },
+  "P123": {
+    "saludo": "¡Hola, Carla!",
+    "mensaje": "Si enero te ofrece un comienzo, recíbelo aunque no esté perfecto. Los mejores despegues también tiemblan un poquito antes de agarrar altura. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P124": {
+    "saludo": "¡Hola, Claudia Isabel!",
+    "mensaje": "Te deseamos un 2027 cocinado a fuego lento, con ingredientes sencillos, gente que pida repetir y el gusto de ver que lo tuyo les hace bien a otros. ¡Feliz año y un abrazo de todo el equipo!"
+  },
+  "P125": {
+    "saludo": "¡Hola, Carmen!",
+    "mensaje": "Antes de hacer la lista de propósitos, haz una de lo que ya lograste. Seguro te sorprende. Y después sí, que venga 2027 con todo lo que todavía quieres aprender. ¡Feliz año!"
+  },
+  "P126": {
+    "saludo": "¡Hola, Derly!",
+    "mensaje": "Que en 2027 te rodee gente capaz de celebrar un avance pequeño como si fuera un gol en el último minuto. Así se llega lejos y se disfruta el viaje. ¡Un abrazo grande y feliz año!"
+  },
+  "P127": {
+    "saludo": "¡Hola, Edison!",
+    "mensaje": "Propuesta para el orden del día de 2027. Primer punto, salud. Segundo, amigos. Tercero, un viaje que todavía no tenga fecha. Aprobado por unanimidad. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P128": {
+    "saludo": "¡Hola, Edy!",
+    "mensaje": "Cada quien tiene su ritmo y el tuyo te trajo hasta acá. Que 2027 respete tus tiempos, te dé un empujoncito cuando lo necesites y te aplauda en cada llegada. ¡Un muy feliz año!"
+  },
+  "P129": {
+    "saludo": "¡Hola, Adriana!",
+    "mensaje": "Que en 2027 una de tus preguntas sencillas termine moviendo algo grande. Suele pasar en las cocinas, en los pasillos y en los audios que empiezan con «oye, se me ocurrió». ¡Feliz año, lleno de buenas sorpresas!"
+  },
+  "P130": {
+    "saludo": "¡Hola, Catalina!",
+    "mensaje": "2027 viene envuelto y todavía no sabemos qué trae. Ojalá al abrirlo encuentres un detalle pensado para ti, con el cariño de quien se tomó el tiempo de escogerlo. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P131": {
+    "saludo": "¡Hola, Fernando!",
+    "mensaje": "Te deseamos un año con calles nuevas por caminar, conversaciones que se alarguen en la esquina y un proyecto que te haga madrugar con ganas. ¡Feliz 2027 y un abrazo de todo el equipo!"
+  },
+  "P132": {
+    "saludo": "¡Hola, María Angélica!",
+    "mensaje": "Que 2027 le quite el polvo a eso que llevas tiempo queriendo hacer. Puede salir imperfecto y pequeño. Con que te haga sonreír el primer día ya va ganando. ¡Feliz año!"
+  },
+  "P133": {
+    "saludo": "¡Hola, Gloria!",
+    "mensaje": "Ojalá en diciembre de 2027 mires atrás y te cueste escoger el mejor mes. Te deseamos doce candidatos muy fuertes y buena compañía en todos. ¡Un abrazo grande y feliz año!"
+  },
+  "P134": {
+    "saludo": "¡Hola, Jhon Fredy!",
+    "mensaje": "Que el nuevo año te dé raíces para los días de viento y pista larga para tomar impulso. Desde acá te estaremos haciendo barra. ¡Feliz 2027 desde Antioquia Scout!"
+  },
+  "P135": {
+    "saludo": "¡Hola, Janeth!",
+    "mensaje": "Hay gente que hace equipo hasta para escoger la película. Que en 2027 tengas cerca a personas así, de las que suman, se ríen y llegan con crispetas. ¡Un muy feliz año!"
+  },
+  "P136": {
+    "saludo": "¡Hola, Julie!",
+    "mensaje": "Vale por una tarde libre, sin culpa y sin celular, para usar cualquier día de 2027. Te lo mandamos con cariño y sin letra pequeña. Gástalo pronto. ¡Feliz año, lleno de buenas sorpresas!"
+  },
+  "P137": {
+    "saludo": "¡Hola, José Fernando!",
+    "mensaje": "Que a 2027 le encuentres el lado recursivo, ese en el que una cuerda, una lona y tres amigos resuelven lo que parecía imposible. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P138": {
+    "saludo": "¡Hola, Jennifer!",
+    "mensaje": "Que el nuevo año sea detallista contigo. Que recuerde qué te hace reír, te guarde buen puesto y te llegue con noticias que merezcan una llamada. ¡Feliz 2027 y un abrazo de todo el equipo!"
+  },
+  "P139": {
+    "saludo": "¡Hola, Jorge!",
+    "mensaje": "A 2026 le agradecemos lo que enseñó, incluso cuando lo hizo a las malas. A 2027 le pedimos para ti buenas conversaciones y razones para creer en lo que haces. ¡Feliz año!"
+  },
+  "P140": {
+    "saludo": "¡Hola, Juan Esteban!",
+    "mensaje": "Esperamos que enero te agarre con un lapicero en la mano y una servilleta libre. Muchos planes de 2027 van a nacer así, entre un tinto y una risa. ¡Un abrazo grande y feliz año!"
+  },
+  "P141": {
+    "saludo": "¡Hola, Juan David!",
+    "mensaje": "Te deseamos trescientos sesenta y cinco días de curiosidad, con permiso para preguntar lo obvio, desarmar una idea y volverla a armar mejor. ¡Feliz 2027 desde Antioquia Scout!"
+  },
+  "P142": {
+    "saludo": "¡Hola, Juan Pablo!",
+    "mensaje": "El cronómetro vuelve a cero para los planes que se quedaron esperando turno. Que 2027 les abra la puerta a los que todavía te ilusionan y te deje soltar tranquilo los demás. ¡Un muy feliz año!"
+  },
+  "P143": {
+    "saludo": "¡Hola, Luisa Fernanda!",
+    "mensaje": "Que 2027 te presente a la persona que faltaba en ese proyecto, un lugar que no conocías y una versión tuya que te guste mucho. ¡Feliz año, lleno de buenas sorpresas!"
+  },
+  "P144": {
+    "saludo": "¡Hola, Luz Yaneth!",
+    "mensaje": "Con ese nombre, tú ya llegas alumbrando. Que en 2027 la luz te alcance también para ti, en los días buenos y en los que amanecen nublados. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P145": {
+    "saludo": "¡Hola, María Josefina!",
+    "mensaje": "Te deseamos un año que dé para contar, con un capítulo de viajes, otro de amistades y uno que todavía no sabes que vas a vivir. ¡Feliz 2027 y un abrazo de todo el equipo!"
+  },
+  "P146": {
+    "saludo": "¡Hola, Marco Andrés!",
+    "mensaje": "Que 2027 te cancele una reunión y te la cambie por un paseo. Que te toque buena carretera, mejor música y alguien que se sepa los atajos. ¡Feliz año!"
+  },
+  "P147": {
+    "saludo": "¡Hola, Maryluz!",
+    "mensaje": "Cuántas cosas que hoy haces sin pensar te daban nervios hace un tiempo. Que 2027 te traiga retos nuevos y te recuerde, cada vez, de lo que eres capaz. ¡Un abrazo grande y feliz año!"
+  },
+  "P148": {
+    "saludo": "¡Hola, Melissa!",
+    "mensaje": "Hay sueños que en enero se ven lejísimos y en junio ya tienen fecha. Que el tuyo sea uno de esos y que te encuentre confiando en ti. ¡Feliz 2027 desde Antioquia Scout!"
+  },
+  "P149": {
+    "saludo": "¡Hola, Natalia!",
+    "mensaje": "Para lo que salga rápido en 2027, un brindis. Para lo que se demore, una silla cómoda y buena conversación mientras tanto. Te deseamos lo uno y lo otro. ¡Un muy feliz año!"
+  },
+  "P150": {
+    "saludo": "¡Hola, Natalia!",
+    "mensaje": "Del curso quedaron preguntas abiertas y eso nos gusta. Ojalá 2027 te vaya contestando algunas por el camino y te deje otras para seguir buscando. ¡Feliz año, lleno de buenas sorpresas!"
+  },
+  "P151": {
+    "saludo": "¡Hola, Natalia!",
+    "mensaje": "Que 2027 te regale muchos «¡funcionó!» dichos en voz alta, con bailecito incluido si nadie está mirando. Y si están mirando, que se unan. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P152": {
+    "saludo": "¡Hola, Olga!",
+    "mensaje": "Llegó el momento de estrenar calendario. Te deseamos pocos tachones, varios corazones y al menos una semana con la palabra «vacaciones» escrita bien grande. ¡Feliz 2027 y un abrazo de todo el equipo!"
+  },
+  "P153": {
+    "saludo": "¡Hola, Liliana!",
+    "mensaje": "Que las buenas ideas de 2027 te encuentren con energía y rodeada de gente que quiera ayudar. Nos alegra que nuestros caminos se hayan cruzado y ojalá se crucen muchas veces más. ¡Feliz año!"
+  },
+  "P154": {
+    "saludo": "¡Hola, Rodrigo!",
+    "mensaje": "Te deseamos un 2027 con desvíos felices, de esos en los que uno se baja a preguntar una dirección y termina almorzando con gente maravillosa. ¡Un abrazo grande y feliz año!"
+  },
+  "P155": {
+    "saludo": "¡Hola, Rolando!",
+    "mensaje": "Siempre hay alguien aprendiendo de lo que hacemos, aunque no nos lo diga. Que en 2027 por fin te lo digan y que te alegre el día entero. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P156": {
+    "saludo": "¡Hola, Sirley!",
+    "mensaje": "Entre todo lo que vas a hacer por los demás en 2027, aparta un renglón con tu nombre. Escríbelo con tinta, para que siga ahí cuando lleguen los afanes. ¡Un muy feliz año!"
+  },
+  "P157": {
+    "saludo": "¡Hola, Sara!",
+    "mensaje": "Tres, dos, uno y empieza todo de nuevo. Que 2027 tenga muchas cuentas regresivas emocionantes, para un viaje, para una visita, para un abrazo esperado. ¡Feliz año, lleno de buenas sorpresas!"
+  },
+  "P158": {
+    "saludo": "¡Hola, Jorge Mario!",
+    "mensaje": "Nuestra meta para tu 2027 es medible y verificable, mínimo una carcajada diaria. Si algún día no la cumples, se acumula para el siguiente. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P159": {
+    "saludo": "¡Hola, Sebastián!",
+    "mensaje": "Que el nuevo año te encuentre ensayando. Un día sale torcido, otro sale mejor y de pronto eso que empezó en el patio ya tiene público. ¡Feliz 2027 y un abrazo de todo el equipo!"
+  },
+  "P160": {
+    "saludo": "¡Hola, Verónica!",
+    "mensaje": "Antes de pasar la página de 2026, léela una vez más. Hay frases tuyas que vale la pena subrayar. Después, que venga una historia nueva y que te encante escribirla. ¡Feliz año!"
+  },
+  "P161": {
+    "saludo": "¡Hola, Yhomed!",
+    "mensaje": "Que en 2027 encuentres en el bolsillo la herramienta precisa, en el camino la señal que faltaba y al lado a alguien que cante para que la ruta se haga corta. ¡Un abrazo grande y feliz año!"
+  },
+  "P162": {
+    "saludo": "¡Hola, Joan David!",
+    "mensaje": "Sacar tiempo para aprender tiene mucho mérito. Que 2027 te dé dónde usar lo aprendido y una buena historia para contarnos cuando nos volvamos a ver. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P163": {
+    "saludo": "¡Hola, Catalina!",
+    "mensaje": "Te mandamos desde Proyectos un abrazo para estrenar 2027, todavía calientico. Que el año te trate bonito, te presente buenas personas y te deje dormir hasta tarde de vez en cuando. ¡Feliz año!"
+  },
+  "P164": {
+    "saludo": "¡Hola, David!",
+    "mensaje": "Si 2027 fuera un planeta por explorar, te imaginamos bajando de primero de la nave, con cara de asombro y sin mirar el manual. Que lo disfrutes entero. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P165": {
+    "saludo": "¡Hola, David!",
+    "mensaje": "Que en 2027 el tablero de control te muestre luces verdes, vuelos emocionantes y aterrizajes suaves. Y que la tripulación también te cuide a ti, sobre todo cuando toque apagar motores y descansar. ¡Feliz año y un abrazo de todo el equipo!"
+  },
+  "P166": {
+    "saludo": "¡Hola, Eduardo!",
+    "mensaje": "Pasábamos a saludar y a dejarte un deseo para 2027. Que te sobren motivos para llamar a la gente que quieres y que siempre te contesten al segundo timbre. ¡Un abrazo grande y feliz año!"
+  },
+  "P167": {
+    "saludo": "Querida familia del Grupo Scout Tercero Guaciri,",
+    "mensaje": "Que las historias de los veteranos y las ocurrencias de los nuevos se sienten juntas en la primera reunión de 2027. De esa mezcla salen las mejores tradiciones de Guaciri. ¡Un apretón de mano izquierda y feliz año!"
+  },
+  "P168": {
+    "saludo": "¡Hola, Jagler David!",
+    "mensaje": "Si existiera un tiquete para asomarse a diciembre de 2027, te lo mandábamos hoy. Apostamos a que te verías sonriendo por algo que todavía ni imaginas. ¡Un muy feliz año!"
+  },
+  "P169": {
+    "saludo": "¡Hola, Julián!",
+    "mensaje": "Que el nuevo año te regale noches de charla en las que todos dicen «ahora sí nos vamos» y nadie se mueve de la silla. ¡Feliz 2027, lleno de buenas sorpresas!"
+  },
+  "P170": {
+    "saludo": "Subjefe Scout Nacional,",
+    "mensaje": "Cada región recibe el año con su propio acento y todas lo hacen con la misma promesa. Desde Antioquia le agradecemos su compañía y le deseamos un 2027 de buenos viajes, acuerdos que unan y encuentros que le recuerden por qué vale la pena servir. ¡Feliz año y un abrazo de todo el equipo!"
+  },
+  "P171": {
+    "saludo": "¡Hola, Sebastián!",
+    "mensaje": "La tripulación tiene una misión, que arranques 2027 de buen humor. Pon esa canción que te levanta el ánimo, súbele al volumen y baila aunque sea con los hombros. ¡Feliz año!"
+  },
+  "P172": {
+    "saludo": "Querida Tropa Dragones 126,",
+    "mensaje": "¡Que se prepare 2027, que ya vienen los Dragones! Les deseamos vuelos en formación, guaridas secas y fuego suficiente para encender todas las fogatas del año. ¡Feliz año y buena caza para toda la tropa!"
+  },
+  "P173": {
+    "saludo": "¡Hola, Valentina!",
+    "mensaje": "Cuando mires el cielo en 2027, acuérdate de que hay muchas personas deseándote cosas buenas al mismo tiempo. Nosotros somos unas cuantas de ellas. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P174": {
+    "saludo": "¡Hola, Camilo!",
+    "mensaje": "Que 2027 llegue a tu puerta con buenas noticias en una mano y algo rico en la otra. Te deseamos salud, amigos de los que se quedan y muchas ganas de empezar. ¡Un muy feliz año!"
+  },
+  "P175": {
+    "saludo": "¡Hola, Andrés Felipe!",
+    "mensaje": "El año que comienza es un lienzo en blanco y nos encanta imaginar los colores que le vas a poner. Gracias por darle identidad a nuestra tripulación. Que 2027 te traiga inspiración, tiempo para crear y archivos finales que de verdad sean los finales. ¡Feliz año!"
+  },
+  "P176": {
+    "saludo": "¡Hola!",
+    "mensaje": "Que en 2027 alguien te guarde la mejor porción, te eche una mano sin que la pidas y se acuerde de ti justo cuando más lo necesites. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P177": {
+    "saludo": "¡Hola!",
+    "mensaje": "Desde nuestra nave se ve cómo el nuevo año va encendiendo ventanas por todo el planeta. A la tuya le mandamos un saludo especial y muchos deseos de salud. ¡Feliz 2027!"
+  },
+  "P178": {
+    "saludo": "¡Hola, Charles!",
+    "mensaje": "Que 2027 te dé una noticia de esas que uno cuenta de pie, porque sentado no aguanta la emoción. Y ojalá llegue temprano en el año. ¡Un abrazo grande y feliz año!"
+  },
+  "P179": {
+    "saludo": "¡Hola!",
+    "mensaje": "Brindamos por las casualidades felices que te esperan en 2027, como un encuentro en el bus, una canción a tiempo o un billete olvidado en el bolsillo. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P180": {
+    "saludo": "¡Hola!",
+    "mensaje": "Te deseamos un 2027 ruidoso en el mejor sentido, con carcajadas en la mesa, amigos en la puerta y música que se oiga desde la esquina. ¡Un muy feliz año!"
+  },
+  "P181": {
+    "saludo": "¡Hola!",
+    "mensaje": "Hay años para correr y años para respirar. Que 2027 sea el que necesitas y te dé la calma para disfrutarlo a tu manera. ¡Feliz año, lleno de buenas sorpresas!"
+  },
+  "P182": {
+    "saludo": "¡Hola!",
+    "mensaje": "Que en 2027 conozcas a alguien con quien hables diez minutos y sientas que llevan diez años de amistad. Pasa, y es una maravilla. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P183": {
+    "saludo": "¡Hola!",
+    "mensaje": "Para el año nuevo te deseamos paz de la sencilla, la de dormir bien, desayunar sin carreras y saber que la gente que quieres está bien. ¡Feliz 2027 y un abrazo de todo el equipo!"
+  },
+  "P184": {
+    "saludo": "¡Hola, Diana!",
+    "mensaje": "Que 2027 te guarde puesto en las mejores sobremesas, te ponga buenos temas de conversación y nunca deje que se acabe el café. ¡Feliz año!"
+  },
+  "P185": {
+    "saludo": "¡Hola, Diana!",
+    "mensaje": "Dicen que los deseos se cumplen más fácil cuando otros también los piden. Piensa en el tuyo para 2027, que nosotros ya nos sumamos. ¡Un abrazo grande y feliz año!"
+  },
+  "P186": {
+    "saludo": "¡Hola, Jerónimo!",
+    "mensaje": "Te deseamos un 2027 con ratos de silencio bueno, de los que dejan oír los propios pensamientos, y con bulla de la alegre para todo lo demás. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P187": {
+    "saludo": "¡Hola, Juan David!",
+    "mensaje": "Que en 2027 el niño que fuiste te haga una visita y te convenza de volar una cometa, comer helado antes del almuerzo o intentar algo sin miedo a que quede mal. ¡Un muy feliz año!"
+  },
+  "P188": {
+    "saludo": "¡Hola!",
+    "mensaje": "Ojalá la mejor foto de tu 2027 salga movida, con el dedo de alguien tapando una esquina y todo el mundo feliz. Esas no se borran nunca. ¡Feliz año, lleno de buenas sorpresas!"
+  },
+  "P189": {
+    "saludo": "¡Hola!",
+    "mensaje": "Este abrazo de Año Nuevo salió de Antioquia sin escalas y con destino a ti. Trae salud, buen ánimo y un montón de cosas buenas para 2027. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P190": {
+    "saludo": "¡Hola!",
+    "mensaje": "Si 2026 te dejó momentos difíciles, ojalá 2027 llegue con más suavidad y te acompañe a tu paso. Desde Proyectos te mandamos mucho cariño para empezar. ¡Feliz año!"
+  },
+  "P191": {
+    "saludo": "¡Hola!",
+    "mensaje": "Que en 2027 nunca te falte quien te mande comida en una coca ni una buena excusa para ir a devolverla y quedarte conversando. ¡Un abrazo grande y feliz año!"
+  },
+  "P192": {
+    "saludo": "¡Hola!",
+    "mensaje": "A quienes leen este saludo les deseamos un 2027 de trabajo en equipo, buenas decisiones y muchas alegrías para todo el grupo. Gracias por la dedicación que le ponen. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P193": {
+    "saludo": "¡Hola!",
+    "mensaje": "Que en 2027 tengas muchos desayunos sin reloj, con buen pan, la ventana abierta y ningún afán. El día siempre empieza mejor así. ¡Un muy feliz año!"
+  },
+  "P194": {
+    "saludo": "¡Hola!",
+    "mensaje": "Para 2027 pedimos que te pasen cosas dignas de contar y que siempre haya alguien dispuesto a oírlas con todos los detalles. ¡Feliz año, lleno de buenas sorpresas!"
+  },
+  "P195": {
+    "saludo": "¡Hola!",
+    "mensaje": "Unos reciben el año con uvas, otros con lentejas en el bolsillo y otros profundos desde las diez. Sea cual sea tu estilo, que 2027 te trate muy bien. ¡Feliz año de parte de nuestra tripulación!"
+  },
+  "P196": {
+    "saludo": "¡Hola!",
+    "mensaje": "La Tierra completa otra vuelta al Sol y tú vas a bordo. Gracias por la compañía en el viaje. Que la de 2027 tenga vistas preciosas. ¡Feliz año y un abrazo de todo el equipo!"
+  },
+  "P197": {
+    "saludo": "¡Hola!",
+    "mensaje": "Que todos los caminos de 2027 te lleven con bien a casa y que siempre haya una luz prendida, un perro contento o una voz que pregunte cómo te fue. ¡Feliz año!"
+  },
+  "P198": {
+    "saludo": "¡Hola!",
+    "mensaje": "Te deseamos un 2027 en el que te des cuenta, un martes cualquiera, de que estás viviendo algo que antes solo soñabas. ¡Un abrazo grande y feliz año!"
+  },
+  "P199": {
+    "saludo": "¡Hola!",
+    "mensaje": "Reto WOW para enero de 2027. Dile a alguien algo bonito que hayas pensado y nunca le hayas dicho. Nosotros empezamos, qué alegría poder saludarte. ¡Feliz año desde Antioquia Scout!"
+  },
+  "P200": {
+    "saludo": "¡Hola!",
+    "mensaje": "Para 2027 les deseamos servidores estables, formularios sin errores y muchas horas lejos de la pantalla con su gente favorita. Gracias por ayudarnos a estar conectados. ¡Un muy feliz año!"
+  },
+  "P201": {
+    "saludo": "¡Hola, Belén!",
+    "mensaje": "Si la tripulación llega a 2027 con todo en su lugar es, en buena parte, gracias a ti. Gracias por cada detalle que resolviste antes de que los demás lo notáramos. Que el nuevo año te cuide con esa misma dedicación y te deje descansar sin lista de pendientes. ¡Feliz año y un abrazo de toda la tripulación!"
+  },
+  "P202": {
+    "saludo": "¡Hola, Adriana!",
+    "mensaje": "¿De qué color crees que va a ser 2027? Nosotros votamos por un azul de cielo despejado con chispitas doradas, aunque confiamos más en tu criterio. Gracias por llenar de creatividad lo que hacemos. Que el nuevo año te sorprenda con paletas que todavía no has probado. ¡Feliz año!"
+  },
+  "P203": {
+    "saludo": "¡Hola, Andrés!",
+    "mensaje": "En 2027 habrá puertas nuevas por tocar y nos encanta saber que contamos contigo para hacerlo. Gracias por abrirle camino a Proyectos Externos. Que a ti también se te abran unas cuantas, de esas que uno cruza con el corazón a mil. ¡Feliz año, compañero de vuelo!"
+  },
+  "P204": {
+    "saludo": "¡Hola, Paulina!",
+    "mensaje": "Te proponemos un convenio para 2027. Nosotros ponemos el cariño y algo de comer, y tú esas ganas de construir alianzas que tanto le aportan a Proyectos Externos. Hay una sola cláusula, prohibido olvidarse de descansar. Que el año te traiga buenos aliados y alegrías enormes. ¡Feliz año de parte de toda la tripulación!"
+  },
+  "P205": {
+    "saludo": "¡Hola, Manuel!",
+    "mensaje": "Sistema 2027 listo para iniciar. Incluye salud, buenas ideas y protección contra el mal genio. Gracias por usar la tecnología para hacernos la vida más fácil. Que este año todo te funcione a la primera y que los únicos reinicios sean para tomar vacaciones. ¡Feliz año!"
+  },
+  "P206": {
+    "saludo": "¡Hola, Marlon!",
+    "mensaje": "En 2027 alguien va a llegar con una idea a medio armar y va a encontrar equipo gracias a ti. Eso nos emociona mucho. Gracias por ayudar a que en la Región dé gusto proponer. Que este año también haya amigos empujando tus propios sueños. ¡Feliz año!"
+  },
+  "P207": {
+    "saludo": "¡Hola, Juana María!",
+    "mensaje": "¿Qué se te ocurre para 2027? Te lo preguntamos en serio, porque nos encanta oírte. Gracias por ayudar a que otros también se animen a contar sus ideas. Te deseamos un año con buenas preguntas, muchas risas y gente que te escuche con ganas. ¡Feliz año!"
+  },
+  "P208": {
+    "saludo": "¡Hola, Gea!",
+    "mensaje": "A 2027 todavía le faltan logo, banda sonora y eslogan, y se nos ocurre que tú podrías ayudarle. Nos alegra compartir contigo el mundo de Marca y las historias de Antioquia Scout. Que el año nuevo te traiga música, juegos y motivos de sobra para decir WOW. ¡Feliz año!"
+  }
+}
